@@ -180,7 +180,23 @@ The local check confirmed that the Python service could answer requests. The ALB
 
 </details>
 
-**Remaining validation:** Verify teardown and a fresh deployment.
+### Infrastructure teardown verification
+
+On December 23, 2026, I destroyed the lab infrastructure
+using Terraform and independently verified resource removal
+using the AWS CLI.
+
+| Validation | Result |
+| --- | --- |
+| Terraform destroy | 36 resources destroyed |
+| Terraform state | Empty |
+| Running or stopped EC2 instances | 0 |
+| Load balancers (ELBv2) | 0 |
+| VPC endpoints | 0 |
+
+All AWS verification checks were performed in us-east-1.
+The source code and deployment documentation remain available
+for future deployments. A fresh deployment has not yet been tested.
 
 ## Tear down
 
