@@ -13,3 +13,19 @@
 # Crash logs
 crash.log
 crash.*.log
+
+# Certificates and private keys
+*.pem
+*.key
+*.pfx
+
+# Environment variables
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local logs
+*.log

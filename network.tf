@@ -17,6 +17,9 @@ locals {
 resource "aws_vpc" "lab" {
   cidr_block = local.vpc_cidr
 
+  enable_dns_support   = true
+  enable_dns_hostnames = true
+
   tags = {
     Name = "aws-site-monitoring-lab"
   }
